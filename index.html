@@ -29,7 +29,7 @@
   </main>
   <aside class="side" id="side"><button class="icon-btn side-close" id="closeMenu">×</button><h2>REGRAS DO JOGO</h2><div class="rule-card"><div class="rule"><i>✋</i><span>Quando a rodada começar, o tema será exibido na tela.</span></div><div class="rule"><i>A</i><span>A partir da primeira letra pressionada, o timer começa a contar.</span></div><div class="rule"><i>↻</i><span>Clique no botão central após uma resposta válida para reiniciar o tempo.</span></div><div class="rule"><i>☠</i><span>Se o tempo acabar e ninguém clicar, o jogo acaba.</span></div></div><h2>CONFIGURAÇÕES</h2><div class="config-card"><div class="control"><label>Nº de jogadores</label><div class="stepper"><button data-step="players" data-dir="-1">−</button><span id="playersValue">4</span><button data-step="players" data-dir="1">+</button></div></div><div class="control"><label>Tempo do timer</label><div class="stepper"><button data-step="time" data-dir="-1">−</button><span id="timeValue">20 segundos</span><button data-step="time" data-dir="1">+</button></div></div><div class="control"><label>Pacote de temas</label><select id="pack"><option value="easy">Fácil</option><option value="geek">Geek</option><option value="brasil">Brasil</option><option value="mix">Misturado</option></select></div><button class="start-btn" id="startBtn">▶ &nbsp; INICIAR JOGO</button></div></aside>
 </div>
-<div class="overlay" id="gameOver"><div class="gameover"><div class="skull">☠️</div><h2>GAME OVER!</h2><p id="gameOverText">Ninguém respondeu a tempo.</p><button id="restartBtn">JOGAR NOVAMENTE ↻</button></div></div>
+<div class="overlay" id="gameOver"><div class="gameover"><div class="skull" id="resultIcon">☠️</div><h2 id="resultTitle">GAME OVER!</h2><p id="gameOverText">Ninguém respondeu a tempo.</p><button id="restartBtn">JOGAR NOVAMENTE ↻</button></div></div>
 <script>
 const ABC='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 const PACKS={easy:[['Animais','🐾'],['Filmes','🎬'],['Comidas','🍔'],['Países','🌎'],['Profissões','💼'],['Séries','📺'],['Cidades','🏙️'],['Frutas','🍓'],['Objetos','📦'],['Esportes','⚽']],geek:[['Pokémon','⚡'],['Animes','🍥'],['Super-heróis','🦸'],['Videogames','🎮'],['Vilões','😈'],['Poderes','✨']],brasil:[['Estados do Brasil','🇧🇷'],['Comidas brasileiras','🍛'],['Times brasileiros','⚽'],['Cantores brasileiros','🎤'],['Cidades brasileiras','🏙️']],mix:[]};PACKS.mix=[...PACKS.easy,...PACKS.geek,...PACKS.brasil];
@@ -41,12 +41,45 @@ ABC.forEach((l,i)=>{const b=document.createElement('button');b.className='letter
 function render(){ $$('#letters .letter').forEach(b=>{b.classList.toggle('used',state.used.has(b.textContent));b.classList.toggle('active',state.active===b.textContent&&!state.used.has(b.textContent));b.disabled=state.used.has(b.textContent)||!state.running});$('#playersStat').textContent=cfg.players;$('#playersValue').textContent=cfg.players;$('#timeStat').textContent=cfg.time+'s';$('#timeValue').textContent=cfg.time+' segundos';$('#roundStat').textContent=state.round;$('#pack').value=cfg.pack;updateTimer(state.left)}
 function theme(){const p=PACKS[cfg.pack]||PACKS.easy;let n;do n=p[Math.floor(Math.random()*p.length)];while(state.theme&&n[0]===state.theme[0]&&p.length>1);state.theme=n;$('#themeName').textContent=n[0];$('#themeIcon').textContent=n[1]}
 function start(){clearInterval(state.timer);state={running:true,used:new Set(),active:null,round:1,left:cfg.time,timer:null,theme:state.theme};theme();$('#centerCaption').innerHTML='CLIQUE EM UMA<br>LETRA PARA COMEÇAR';$('#gameOver').classList.remove('open');render();closeSide()}
-function pick(l){if(!state.running||state.used.has(l))return;state.active=l;$('#centerCaption').innerHTML='RESPONDEU?<br>APERTE A MÃO';startTimer();beep(480,.06);render()}
-function confirm(){if(!state.running){start();return}if(!state.active)return;if(state.used.has(state.active))return;state.used.add(state.active);state.round++;beep(740,.08);if(state.used.size===26){gameOver(true);return}state.active=null;state.left=cfg.time;clearInterval(state.timer);$('#centerCaption').innerHTML='ESCOLHA A PRÓXIMA<br>LETRA';render()}
+function pick(l){
+  if(!state.running||state.used.has(l))return;
+  state.active=l;
+  state.used.add(l);
+  state.round++;
+  beep(480,.06);
+
+  if(state.used.size===ABC.length){
+    gameOver(true);
+    return;
+  }
+
+  $('#centerCaption').innerHTML='CLIQUE EM OUTRA<br>LETRA PARA REINICIAR';
+  startTimer();
+  render();
+}
+function confirm(){
+  if(!state.running){start();return}
+  if(!state.active)return;
+  startTimer();
+  beep(740,.08);
+}
 function startTimer(){clearInterval(state.timer);state.left=cfg.time;const started=performance.now();state.timer=setInterval(()=>{state.left=Math.max(0,cfg.time-(performance.now()-started)/1000);updateTimer(state.left);colorize();if(state.left<=0)gameOver(false)},80)}
 function updateTimer(v){const n=Math.ceil(v);$('#timer').textContent=`00:${String(n).padStart(2,'0')}`}
 function colorize(){const n=Math.ceil(state.left);$$('#letters .letter').forEach(b=>{b.classList.remove('warn','danger');if(b.textContent===state.active){if(n<=3)b.classList.add('danger');else if(n<=7)b.classList.add('warn')}});$('#timer').style.color=n<=3?'var(--red)':n<=7?'var(--amber)':'var(--blue)'}
-function gameOver(win){clearInterval(state.timer);state.running=false;$('#gameOverText').textContent=win?'Vocês completaram todas as letras!':'Ninguém respondeu a tempo.';$('#gameOver').classList.add('open');beep(win?900:180,.25);render()}
+function gameOver(win){
+  clearInterval(state.timer);
+  state.running=false;
+
+  $('#resultIcon').textContent=win?'🏆':'☠️';
+  $('#resultTitle').textContent=win?'VITÓRIA!':'GAME OVER!';
+  $('#gameOverText').textContent=win
+    ?'Vocês completaram todas as letras!'
+    :'Ninguém respondeu a tempo.';
+
+  $('#gameOver').classList.add('open');
+  beep(win?900:180,.25);
+  render();
+}
 function beep(freq,dur){if(!cfg.sound)return;try{const a=new (window.AudioContext||window.webkitAudioContext)(),o=a.createOscillator(),g=a.createGain();o.frequency.value=freq;g.gain.value=.04;o.connect(g);g.connect(a.destination);o.start();g.gain.exponentialRampToValueAtTime(.001,a.currentTime+dur);o.stop(a.currentTime+dur)}catch(e){}}
 $$('[data-step]').forEach(b=>b.onclick=()=>{if(b.dataset.step==='players')cfg.players=Math.min(12,Math.max(2,cfg.players+Number(b.dataset.dir)));else cfg.time=Math.min(60,Math.max(5,cfg.time+Number(b.dataset.dir)*5));localStorage.setItem('roda-cfg',JSON.stringify(cfg));render()});
 $('#pack').onchange=e=>{cfg.pack=e.target.value;localStorage.setItem('roda-cfg',JSON.stringify(cfg));theme()};$('#startBtn').onclick=start;$('#centerBtn').onclick=confirm;$('#restartBtn').onclick=start;$('#soundBtn').onclick=()=>{cfg.sound=!cfg.sound;$('#soundBtn').textContent=cfg.sound?'🔊':'🔇';localStorage.setItem('roda-cfg',JSON.stringify(cfg))};
