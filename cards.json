@@ -1,0 +1,2202 @@
+[
+  {
+    "category": "Filmes e Séries",
+    "word": "Harry Potter",
+    "forbidden": [
+      "bruxo",
+      "varinha",
+      "Hogwarts",
+      "magia",
+      "cicatriz"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Titanic",
+    "forbidden": [
+      "navio",
+      "iceberg",
+      "Rose",
+      "Jack",
+      "afundar"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Batman",
+    "forbidden": [
+      "morcego",
+      "Gotham",
+      "Coringa",
+      "Bruce",
+      "herói"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Homem-Aranha",
+    "forbidden": [
+      "aranha",
+      "teia",
+      "Peter",
+      "Marvel",
+      "prédio"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Vingadores",
+    "forbidden": [
+      "Marvel",
+      "Thanos",
+      "heróis",
+      "Thor",
+      "Homem de Ferro"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Star Wars",
+    "forbidden": [
+      "Jedi",
+      "Sabres",
+      "força",
+      "Darth Vader",
+      "espaço"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Stranger Things",
+    "forbidden": [
+      "Eleven",
+      "Netflix",
+      "monstro",
+      "Hawkins",
+      "invertido"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Breaking Bad",
+    "forbidden": [
+      "Walter White",
+      "química",
+      "drogas",
+      "Heisenberg",
+      "Jesse"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Friends",
+    "forbidden": [
+      "amigos",
+      "Rachel",
+      "Ross",
+      "Monica",
+      "café"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "The Office",
+    "forbidden": [
+      "escritório",
+      "Michael Scott",
+      "Dunder Mifflin",
+      "Jim",
+      "Dwight"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Game of Thrones",
+    "forbidden": [
+      "dragões",
+      "trono",
+      "Jon Snow",
+      "Westeros",
+      "Daenerys"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "O Senhor dos Anéis",
+    "forbidden": [
+      "anel",
+      "Frodo",
+      "Sauron",
+      "Gandalf",
+      "Mordor"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Jurassic Park",
+    "forbidden": [
+      "dinossauro",
+      "parque",
+      "T-Rex",
+      "ilha",
+      "Spielberg"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Shrek",
+    "forbidden": [
+      "ogro",
+      "Fiona",
+      "burro",
+      "pântano",
+      "verde"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Frozen",
+    "forbidden": [
+      "Elsa",
+      "Anna",
+      "gelo",
+      "neve",
+      "Disney"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Divertida Mente",
+    "forbidden": [
+      "emoções",
+      "Alegria",
+      "Tristeza",
+      "Riley",
+      "cérebro"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Toy Story",
+    "forbidden": [
+      "Woody",
+      "Buzz",
+      "brinquedos",
+      "Andy",
+      "Pixar"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Procurando Nemo",
+    "forbidden": [
+      "peixe",
+      "pai",
+      "oceano",
+      "Dory",
+      "palhaço"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Matrix",
+    "forbidden": [
+      "Neo",
+      "pílula",
+      "simulação",
+      "Keanu",
+      "realidade"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Avatar",
+    "forbidden": [
+      "Pandora",
+      "azul",
+      "Na'vi",
+      "James Cameron",
+      "alienígena"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Wandinha",
+    "forbidden": [
+      "Addams",
+      "Netflix",
+      "mão",
+      "dança",
+      "escola"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Round 6",
+    "forbidden": [
+      "Coreia",
+      "jogos",
+      "boneca",
+      "competição",
+      "Netflix"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "La Casa de Papel",
+    "forbidden": [
+      "assalto",
+      "máscara",
+      "Professor",
+      "Espanha",
+      "banco"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Os Simpsons",
+    "forbidden": [
+      "Homer",
+      "Bart",
+      "amarelo",
+      "Springfield",
+      "Marge"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Bob Esponja",
+    "forbidden": [
+      "abacaxi",
+      "Patrick",
+      "fundo do mar",
+      "Siri Cascudo",
+      "Calça Quadrada"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Coringa",
+    "forbidden": [
+      "palhaço",
+      "Batman",
+      "Gotham",
+      "risada",
+      "vilão"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Interestelar",
+    "forbidden": [
+      "espaço",
+      "buraco negro",
+      "tempo",
+      "astronauta",
+      "Nolan"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Velozes e Furiosos",
+    "forbidden": [
+      "carros",
+      "corrida",
+      "Toretto",
+      "família",
+      "velocidade"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Barbie",
+    "forbidden": [
+      "rosa",
+      "boneca",
+      "Ken",
+      "Mattel",
+      "filme"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Oppenheimer",
+    "forbidden": [
+      "bomba",
+      "atômica",
+      "cientista",
+      "Nolan",
+      "guerra"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Deadpool",
+    "forbidden": [
+      "vermelho",
+      "Marvel",
+      "máscara",
+      "anti-herói",
+      "Wolverine"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Wolverine",
+    "forbidden": [
+      "garras",
+      "mutante",
+      "X-Men",
+      "Logan",
+      "adamantium"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Superman",
+    "forbidden": [
+      "capa",
+      "voar",
+      "Kripton",
+      "Clark Kent",
+      "herói"
+    ]
+  },
+  {
+    "category": "Filmes e Séries",
+    "word": "Cinderela",
+    "forbidden": [
+      "sapato",
+      "princesa",
+      "meia-noite",
+      "abóbora",
+      "baile"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Minecraft",
+    "forbidden": [
+      "blocos",
+      "construir",
+      "Creeper",
+      "diamante",
+      "picareta"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Fortnite",
+    "forbidden": [
+      "battle royale",
+      "construção",
+      "skin",
+      "ilha",
+      "dança"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Mario",
+    "forbidden": [
+      "encanador",
+      "Luigi",
+      "princesa",
+      "cogumelo",
+      "Nintendo"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Sonic",
+    "forbidden": [
+      "ouriço",
+      "azul",
+      "rápido",
+      "anéis",
+      "Sega"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Pokémon",
+    "forbidden": [
+      "Pikachu",
+      "monstros",
+      "capturar",
+      "Ash",
+      "pokébola"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "GTA",
+    "forbidden": [
+      "roubar",
+      "carro",
+      "cidade",
+      "Rockstar",
+      "crime"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "The Sims",
+    "forbidden": [
+      "simulação",
+      "casa",
+      "família",
+      "personagem",
+      "vida"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "God of War",
+    "forbidden": [
+      "Kratos",
+      "Atreus",
+      "machado",
+      "deuses",
+      "PlayStation"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "The Last of Us",
+    "forbidden": [
+      "Joel",
+      "Ellie",
+      "zumbi",
+      "fungo",
+      "apocalipse"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Resident Evil",
+    "forbidden": [
+      "zumbis",
+      "terror",
+      "Umbrella",
+      "Leon",
+      "vírus"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Call of Duty",
+    "forbidden": [
+      "guerra",
+      "tiro",
+      "soldado",
+      "multiplayer",
+      "arma"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Counter-Strike",
+    "forbidden": [
+      "terrorista",
+      "bomba",
+      "tiro",
+      "Valve",
+      "competitivo"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "League of Legends",
+    "forbidden": [
+      "LoL",
+      "campeões",
+      "torres",
+      "Riot",
+      "MOBA"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Valorant",
+    "forbidden": [
+      "agentes",
+      "habilidades",
+      "Riot",
+      "tiro",
+      "Spike"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Free Fire",
+    "forbidden": [
+      "celular",
+      "battle royale",
+      "Garena",
+      "Booyah",
+      "tiro"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Roblox",
+    "forbidden": [
+      "jogos",
+      "avatar",
+      "criar",
+      "plataforma",
+      "blocos"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Zelda",
+    "forbidden": [
+      "Link",
+      "princesa",
+      "espada",
+      "Hyrule",
+      "Nintendo"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Tetris",
+    "forbidden": [
+      "peças",
+      "encaixar",
+      "linhas",
+      "blocos",
+      "quebra-cabeça"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Pac-Man",
+    "forbidden": [
+      "fantasmas",
+      "amarelo",
+      "bolinhas",
+      "labirinto",
+      "arcade"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Among Us",
+    "forbidden": [
+      "impostor",
+      "tripulação",
+      "nave",
+      "suspeito",
+      "tarefas"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "FIFA",
+    "forbidden": [
+      "futebol",
+      "EA",
+      "bola",
+      "console",
+      "seleções"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Forza Horizon",
+    "forbidden": [
+      "carros",
+      "corrida",
+      "mundo aberto",
+      "Xbox",
+      "velocidade"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Dark Souls",
+    "forbidden": [
+      "difícil",
+      "chefes",
+      "fogueira",
+      "morrer",
+      "FromSoftware"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Elden Ring",
+    "forbidden": [
+      "anel",
+      "chefes",
+      "mundo aberto",
+      "Malênia",
+      "FromSoftware"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Hollow Knight",
+    "forbidden": [
+      "inseto",
+      "cavaleiro",
+      "Hallownest",
+      "exploração",
+      "indie"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Stardew Valley",
+    "forbidden": [
+      "fazenda",
+      "plantar",
+      "aldeia",
+      "colheita",
+      "casamento"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Nintendo Switch",
+    "forbidden": [
+      "console",
+      "portátil",
+      "Joy-Con",
+      "Mario",
+      "Nintendo"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "PlayStation",
+    "forbidden": [
+      "Sony",
+      "console",
+      "controle",
+      "jogos",
+      "PS5"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Xbox",
+    "forbidden": [
+      "Microsoft",
+      "console",
+      "Game Pass",
+      "controle",
+      "verde"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Steam",
+    "forbidden": [
+      "PC",
+      "jogos",
+      "Valve",
+      "biblioteca",
+      "loja"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Discord",
+    "forbidden": [
+      "servidor",
+      "voz",
+      "chat",
+      "gamers",
+      "canais"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Twitch",
+    "forbidden": [
+      "live",
+      "streamer",
+      "chat",
+      "transmissão",
+      "roxo"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Dragon Ball",
+    "forbidden": [
+      "Goku",
+      "Super Saiyajin",
+      "Vegeta",
+      "esferas",
+      "anime"
+    ]
+  },
+  {
+    "category": "Games e Geek",
+    "word": "Naruto",
+    "forbidden": [
+      "ninja",
+      "Konoha",
+      "Sasuke",
+      "Hokage",
+      "anime"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Pizza",
+    "forbidden": [
+      "queijo",
+      "massa",
+      "forno",
+      "calabresa",
+      "fatia"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Hambúrguer",
+    "forbidden": [
+      "pão",
+      "carne",
+      "queijo",
+      "lanche",
+      "fast-food"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Sushi",
+    "forbidden": [
+      "japonês",
+      "arroz",
+      "peixe",
+      "cru",
+      "alga"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Feijoada",
+    "forbidden": [
+      "feijão",
+      "porco",
+      "arroz",
+      "couve",
+      "preto"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Lasanha",
+    "forbidden": [
+      "massa",
+      "camadas",
+      "queijo",
+      "molho",
+      "forno"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Churrasco",
+    "forbidden": [
+      "carne",
+      "brasa",
+      "carvão",
+      "grelha",
+      "espeto"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Coxinha",
+    "forbidden": [
+      "frango",
+      "salgado",
+      "massa",
+      "frito",
+      "catupiry"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Pão de queijo",
+    "forbidden": [
+      "Minas",
+      "polvilho",
+      "forno",
+      "café",
+      "bolinha"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Brigadeiro",
+    "forbidden": [
+      "chocolate",
+      "leite condensado",
+      "granulado",
+      "doce",
+      "festa"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Sorvete",
+    "forbidden": [
+      "gelado",
+      "casquinha",
+      "creme",
+      "sabor",
+      "verão"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Açaí",
+    "forbidden": [
+      "roxo",
+      "tigela",
+      "granola",
+      "fruta",
+      "gelado"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Pastel",
+    "forbidden": [
+      "feira",
+      "frito",
+      "massa",
+      "recheio",
+      "caldo de cana"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Tapioca",
+    "forbidden": [
+      "goma",
+      "mandioca",
+      "frigideira",
+      "recheio",
+      "nordeste"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Pipoca",
+    "forbidden": [
+      "milho",
+      "cinema",
+      "estourar",
+      "salgada",
+      "panela"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Chocolate",
+    "forbidden": [
+      "cacau",
+      "barra",
+      "doce",
+      "leite",
+      "amargo"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Bolo de aniversário",
+    "forbidden": [
+      "vela",
+      "festa",
+      "parabéns",
+      "recheio",
+      "fatia"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Panqueca",
+    "forbidden": [
+      "massa",
+      "frigideira",
+      "recheio",
+      "enrolar",
+      "molho"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Macarrão",
+    "forbidden": [
+      "massa",
+      "espaguete",
+      "molho",
+      "italiano",
+      "garfo"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Batata frita",
+    "forbidden": [
+      "óleo",
+      "salgada",
+      "crocante",
+      "fast-food",
+      "palito"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Café",
+    "forbidden": [
+      "cafeína",
+      "grão",
+      "xícara",
+      "manhã",
+      "quente"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Cachorro-quente",
+    "forbidden": [
+      "salsicha",
+      "pão",
+      "mostarda",
+      "ketchup",
+      "lanche"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Pudim",
+    "forbidden": [
+      "leite condensado",
+      "caramelo",
+      "sobremesa",
+      "forma",
+      "doce"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Mousse",
+    "forbidden": [
+      "sobremesa",
+      "cremoso",
+      "chocolate",
+      "maracujá",
+      "geladeira"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Bacon",
+    "forbidden": [
+      "porco",
+      "frito",
+      "crocante",
+      "gordura",
+      "café da manhã"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Omelete",
+    "forbidden": [
+      "ovo",
+      "frigideira",
+      "queijo",
+      "bater",
+      "café da manhã"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Salada",
+    "forbidden": [
+      "alface",
+      "tomate",
+      "verdura",
+      "saudável",
+      "tempero"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Cuscuz",
+    "forbidden": [
+      "milho",
+      "nordeste",
+      "vapor",
+      "flocão",
+      "manteiga"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Yakissoba",
+    "forbidden": [
+      "macarrão",
+      "oriental",
+      "legumes",
+      "shoyu",
+      "wok"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Ramen",
+    "forbidden": [
+      "japonês",
+      "caldo",
+      "macarrão",
+      "ovo",
+      "tigela"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Guacamole",
+    "forbidden": [
+      "abacate",
+      "mexicano",
+      "limão",
+      "nachos",
+      "verde"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Taco",
+    "forbidden": [
+      "mexicano",
+      "tortilha",
+      "recheio",
+      "carne",
+      "crocante"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Fondue",
+    "forbidden": [
+      "queijo",
+      "chocolate",
+      "panela",
+      "mergulhar",
+      "inverno"
+    ]
+  },
+  {
+    "category": "Comidas",
+    "word": "Paçoca",
+    "forbidden": [
+      "amendoim",
+      "doce",
+      "festa junina",
+      "esfarelar",
+      "quadrado"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Praia",
+    "forbidden": [
+      "mar",
+      "areia",
+      "sol",
+      "ondas",
+      "verão"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Aeroporto",
+    "forbidden": [
+      "avião",
+      "voo",
+      "embarque",
+      "bagagem",
+      "pista"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Paris",
+    "forbidden": [
+      "França",
+      "Torre Eiffel",
+      "romance",
+      "capital",
+      "Louvre"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Nova York",
+    "forbidden": [
+      "Estados Unidos",
+      "Times Square",
+      "Estátua da Liberdade",
+      "Manhattan",
+      "arranha-céu"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Rio de Janeiro",
+    "forbidden": [
+      "Cristo Redentor",
+      "Copacabana",
+      "praia",
+      "carnaval",
+      "Pão de Açúcar"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "São Paulo",
+    "forbidden": [
+      "Paulista",
+      "trânsito",
+      "metrô",
+      "capital",
+      "prédios"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Japão",
+    "forbidden": [
+      "Tóquio",
+      "sushi",
+      "anime",
+      "oriental",
+      "samurai"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Egito",
+    "forbidden": [
+      "pirâmides",
+      "faraó",
+      "deserto",
+      "Nilo",
+      "múmia"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Disney",
+    "forbidden": [
+      "Mickey",
+      "parque",
+      "Orlando",
+      "princesas",
+      "castelo"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Museu",
+    "forbidden": [
+      "arte",
+      "exposição",
+      "quadros",
+      "história",
+      "visitar"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Cinema",
+    "forbidden": [
+      "filme",
+      "tela",
+      "pipoca",
+      "ingresso",
+      "sala"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Shopping",
+    "forbidden": [
+      "lojas",
+      "compras",
+      "praça de alimentação",
+      "cinema",
+      "roupas"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Hospital",
+    "forbidden": [
+      "médico",
+      "paciente",
+      "doença",
+      "enfermeiro",
+      "emergência"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Escola",
+    "forbidden": [
+      "aluno",
+      "professor",
+      "aula",
+      "prova",
+      "caderno"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Biblioteca",
+    "forbidden": [
+      "livros",
+      "ler",
+      "silêncio",
+      "estantes",
+      "emprestar"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Estádio",
+    "forbidden": [
+      "futebol",
+      "torcida",
+      "arquibancada",
+      "jogo",
+      "gramado"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Academia",
+    "forbidden": [
+      "musculação",
+      "pesos",
+      "treino",
+      "esteira",
+      "exercício"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Zoológico",
+    "forbidden": [
+      "animais",
+      "jaulas",
+      "visitar",
+      "leão",
+      "girafa"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Aquário",
+    "forbidden": [
+      "peixes",
+      "vidro",
+      "água",
+      "tubarão",
+      "marinho"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Montanha",
+    "forbidden": [
+      "alto",
+      "subir",
+      "pico",
+      "trilha",
+      "neve"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Cachoeira",
+    "forbidden": [
+      "água",
+      "queda",
+      "rio",
+      "natureza",
+      "banho"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Deserto",
+    "forbidden": [
+      "areia",
+      "calor",
+      "dunas",
+      "cacto",
+      "seco"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Floresta",
+    "forbidden": [
+      "árvores",
+      "verde",
+      "animais",
+      "mata",
+      "natureza"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Ilha",
+    "forbidden": [
+      "mar",
+      "terra",
+      "isolada",
+      "praia",
+      "barco"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Castelo",
+    "forbidden": [
+      "rei",
+      "rainha",
+      "torre",
+      "medieval",
+      "princesa"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Hotel",
+    "forbidden": [
+      "hospedagem",
+      "quarto",
+      "recepção",
+      "viagem",
+      "diária"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Camping",
+    "forbidden": [
+      "barraca",
+      "natureza",
+      "fogueira",
+      "dormir",
+      "acampamento"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Cruzeiro",
+    "forbidden": [
+      "navio",
+      "mar",
+      "viagem",
+      "cabine",
+      "porto"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Metrô",
+    "forbidden": [
+      "trem",
+      "estação",
+      "trilho",
+      "subterrâneo",
+      "transporte"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Rodoviária",
+    "forbidden": [
+      "ônibus",
+      "passagem",
+      "viagem",
+      "embarque",
+      "terminal"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Itália",
+    "forbidden": [
+      "Roma",
+      "pizza",
+      "macarrão",
+      "Europa",
+      "Coliseu"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Argentina",
+    "forbidden": [
+      "Buenos Aires",
+      "tango",
+      "Messi",
+      "vizinho",
+      "empanada"
+    ]
+  },
+  {
+    "category": "Lugares e Viagens",
+    "word": "Londres",
+    "forbidden": [
+      "Inglaterra",
+      "Big Ben",
+      "ônibus vermelho",
+      "Reino Unido",
+      "capital"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Celular",
+    "forbidden": [
+      "telefone",
+      "ligar",
+      "tela",
+      "aplicativo",
+      "mensagem"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Geladeira",
+    "forbidden": [
+      "frio",
+      "comida",
+      "cozinha",
+      "freezer",
+      "porta"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Chuveiro",
+    "forbidden": [
+      "banho",
+      "água",
+      "quente",
+      "banheiro",
+      "sabonete"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Escova de dentes",
+    "forbidden": [
+      "pasta",
+      "boca",
+      "limpar",
+      "cárie",
+      "cerdas"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Guarda-chuva",
+    "forbidden": [
+      "chuva",
+      "molhar",
+      "abrir",
+      "proteção",
+      "tempo"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Óculos",
+    "forbidden": [
+      "visão",
+      "lente",
+      "enxergar",
+      "rosto",
+      "armação"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Controle remoto",
+    "forbidden": [
+      "televisão",
+      "botão",
+      "canal",
+      "volume",
+      "pilha"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Travesseiro",
+    "forbidden": [
+      "cabeça",
+      "dormir",
+      "cama",
+      "macio",
+      "noite"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Espelho",
+    "forbidden": [
+      "reflexo",
+      "imagem",
+      "vidro",
+      "rosto",
+      "olhar"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Chave",
+    "forbidden": [
+      "porta",
+      "fechadura",
+      "abrir",
+      "metal",
+      "casa"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Carteira",
+    "forbidden": [
+      "dinheiro",
+      "documento",
+      "cartão",
+      "bolso",
+      "guardar"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Relógio",
+    "forbidden": [
+      "horas",
+      "tempo",
+      "pulso",
+      "ponteiros",
+      "minutos"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Ventilador",
+    "forbidden": [
+      "vento",
+      "calor",
+      "hélice",
+      "ar",
+      "ligar"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Ar-condicionado",
+    "forbidden": [
+      "frio",
+      "climatizar",
+      "temperatura",
+      "controle",
+      "calor"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Máquina de lavar",
+    "forbidden": [
+      "roupa",
+      "sabão",
+      "limpar",
+      "centrifugar",
+      "lavanderia"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Micro-ondas",
+    "forbidden": [
+      "esquentar",
+      "comida",
+      "cozinha",
+      "minutos",
+      "forno"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Elevador",
+    "forbidden": [
+      "subir",
+      "descer",
+      "prédio",
+      "andar",
+      "botão"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Semáforo",
+    "forbidden": [
+      "trânsito",
+      "vermelho",
+      "verde",
+      "amarelo",
+      "carros"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Bicicleta",
+    "forbidden": [
+      "pedal",
+      "duas rodas",
+      "guidão",
+      "corrente",
+      "andar"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Carro",
+    "forbidden": [
+      "motor",
+      "rodas",
+      "dirigir",
+      "volante",
+      "estrada"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Ônibus",
+    "forbidden": [
+      "passageiros",
+      "motorista",
+      "transporte",
+      "ponto",
+      "coletivo"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Computador",
+    "forbidden": [
+      "teclado",
+      "mouse",
+      "monitor",
+      "internet",
+      "PC"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Internet",
+    "forbidden": [
+      "Wi-Fi",
+      "rede",
+      "conexão",
+      "site",
+      "online"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Senha",
+    "forbidden": [
+      "acesso",
+      "segredo",
+      "login",
+      "caracteres",
+      "conta"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Aniversário",
+    "forbidden": [
+      "festa",
+      "bolo",
+      "parabéns",
+      "idade",
+      "presente"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Casamento",
+    "forbidden": [
+      "noivos",
+      "aliança",
+      "cerimônia",
+      "festa",
+      "vestido"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Férias",
+    "forbidden": [
+      "descanso",
+      "viagem",
+      "trabalho",
+      "folga",
+      "praia"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Segunda-feira",
+    "forbidden": [
+      "semana",
+      "trabalho",
+      "domingo",
+      "início",
+      "segunda"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Dinheiro",
+    "forbidden": [
+      "real",
+      "nota",
+      "moeda",
+      "comprar",
+      "pagar"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Pix",
+    "forbidden": [
+      "transferência",
+      "banco",
+      "instantâneo",
+      "chave",
+      "pagamento"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Entrega",
+    "forbidden": [
+      "pacote",
+      "receber",
+      "motoboy",
+      "endereço",
+      "pedido"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Correio",
+    "forbidden": [
+      "carta",
+      "encomenda",
+      "carteiro",
+      "entrega",
+      "agência"
+    ]
+  },
+  {
+    "category": "Cotidiano",
+    "word": "Selfie",
+    "forbidden": [
+      "foto",
+      "celular",
+      "rosto",
+      "câmera",
+      "sozinho"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Taylor Swift",
+    "forbidden": [
+      "cantora",
+      "eras",
+      "álbum",
+      "Swifties",
+      "pop"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Beyoncé",
+    "forbidden": [
+      "cantora",
+      "Single Ladies",
+      "Renaissance",
+      "Queen B",
+      "música"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Anitta",
+    "forbidden": [
+      "funk",
+      "cantora",
+      "Brasil",
+      "Envolver",
+      "internacional"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Lady Gaga",
+    "forbidden": [
+      "cantora",
+      "Poker Face",
+      "vestido de carne",
+      "pop",
+      "Oscar"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Michael Jackson",
+    "forbidden": [
+      "rei do pop",
+      "Moonwalk",
+      "Thriller",
+      "luva",
+      "cantor"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Elvis Presley",
+    "forbidden": [
+      "rock",
+      "rei",
+      "dança",
+      "Graceland",
+      "cantor"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Rihanna",
+    "forbidden": [
+      "cantora",
+      "Fenty",
+      "Diamonds",
+      "Barbados",
+      "pop"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Ariana Grande",
+    "forbidden": [
+      "cantora",
+      "rabo de cavalo",
+      "Thank U Next",
+      "pop",
+      "voz"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Bruno Mars",
+    "forbidden": [
+      "cantor",
+      "24K Magic",
+      "Uptown Funk",
+      "pop",
+      "show"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Shakira",
+    "forbidden": [
+      "cantora",
+      "quadril",
+      "Colômbia",
+      "Waka Waka",
+      "pop"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "BTS",
+    "forbidden": [
+      "K-pop",
+      "Coreia",
+      "grupo",
+      "ARMY",
+      "música"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Blackpink",
+    "forbidden": [
+      "K-pop",
+      "grupo",
+      "Jennie",
+      "Lisa",
+      "Coreia"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Neymar",
+    "forbidden": [
+      "futebol",
+      "Brasil",
+      "PSG",
+      "Santos",
+      "atacante"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Messi",
+    "forbidden": [
+      "Argentina",
+      "futebol",
+      "Barcelona",
+      "Copa do Mundo",
+      "camisa 10"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Cristiano Ronaldo",
+    "forbidden": [
+      "Portugal",
+      "CR7",
+      "futebol",
+      "Real Madrid",
+      "Siu"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Pelé",
+    "forbidden": [
+      "rei do futebol",
+      "Santos",
+      "Brasil",
+      "tricampeão",
+      "gols"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Ayrton Senna",
+    "forbidden": [
+      "Fórmula 1",
+      "piloto",
+      "Brasil",
+      "McLaren",
+      "Ímola"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Lewis Hamilton",
+    "forbidden": [
+      "Fórmula 1",
+      "piloto",
+      "Mercedes",
+      "Ferrari",
+      "campeão"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "MrBeast",
+    "forbidden": [
+      "YouTube",
+      "desafios",
+      "dinheiro",
+      "vídeos",
+      "criador"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "TikTok",
+    "forbidden": [
+      "vídeos",
+      "curtos",
+      "dança",
+      "rede social",
+      "viral"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Instagram",
+    "forbidden": [
+      "fotos",
+      "stories",
+      "seguidores",
+      "rede social",
+      "reels"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "YouTube",
+    "forbidden": [
+      "vídeos",
+      "canal",
+      "inscrever",
+      "Google",
+      "play"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Netflix",
+    "forbidden": [
+      "streaming",
+      "séries",
+      "filmes",
+      "assinatura",
+      "vermelho"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Spotify",
+    "forbidden": [
+      "música",
+      "playlist",
+      "streaming",
+      "verde",
+      "ouvir"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Carnaval",
+    "forbidden": [
+      "samba",
+      "desfile",
+      "folia",
+      "bloco",
+      "fantasia"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Halloween",
+    "forbidden": [
+      "terror",
+      "abóbora",
+      "doces",
+      "bruxas",
+      "outubro"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Natal",
+    "forbidden": [
+      "Papai Noel",
+      "presente",
+      "dezembro",
+      "árvore",
+      "ceia"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "BBB",
+    "forbidden": [
+      "reality",
+      "paredão",
+      "casa",
+      "Globo",
+      "eliminação"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Oscar",
+    "forbidden": [
+      "cinema",
+      "prêmio",
+      "estatueta",
+      "filme",
+      "Hollywood"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Grammy",
+    "forbidden": [
+      "música",
+      "prêmio",
+      "cantor",
+      "troféu",
+      "álbum"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Memes",
+    "forbidden": [
+      "internet",
+      "viral",
+      "piada",
+      "imagem",
+      "humor"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Influenciador",
+    "forbidden": [
+      "seguidores",
+      "redes sociais",
+      "publicidade",
+      "conteúdo",
+      "famoso"
+    ]
+  },
+  {
+    "category": "Cultura Pop",
+    "word": "Podcast",
+    "forbidden": [
+      "áudio",
+      "entrevista",
+      "microfone",
+      "episódio",
+      "conversa"
+    ]
+  }
+]
